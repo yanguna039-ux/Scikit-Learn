@@ -1,0 +1,6 @@
+{
+  "name": "Scikit-Learn 演算法地圖互動學習網",
+  "description": "互動式 Scikit-Learn 演算法決策流程圖、演算法圖鑑、超參數視覺化實驗室與實戰情境測驗，幫助學習者精準選擇機器學習模型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
